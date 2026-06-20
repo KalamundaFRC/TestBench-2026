@@ -16,4 +16,11 @@ public final class Constants {
   public static class OperatorConstants {
     public static final int kDriverControllerPort = 0;
   }
+  //public static class TestBenchConstants
+
+  double speed = 1;
+  double voltage = 6;
+  double currentLimit = 30;
+  int ID = 1;
+  boolean isrunning = false;
 }
